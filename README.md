@@ -1,5 +1,7 @@
 # devops-capstone-project
 
+![Build Status](https://github.com/BrunoMezaT/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+
 This repository uses the starter code for the IBM DevOps Capstone Project, which will be used to create a REST API with a FLASK application, as well as applying TDD, adding continuous integration with security. Lastly deploying this project to Kubernetes and setting up an entire automated CI/CD pipeline.
 
 ## Usage
